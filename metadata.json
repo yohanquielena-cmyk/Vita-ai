@@ -1,0 +1,5 @@
+{
+  "name": "Vita-Ai",
+  "description": "Precision nutrition tracking with macro block system and AI-powered future self visualization.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
